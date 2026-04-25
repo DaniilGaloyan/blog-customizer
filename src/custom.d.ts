@@ -7,6 +7,8 @@ declare module '*.svg' {
 	export default src;
 }
 
+declare module '*.scss';
+
 declare module '*.png';
 
 declare module '*.jpg';
